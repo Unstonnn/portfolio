@@ -7,9 +7,9 @@
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Outfit:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="icon" type="image/webp" href="https://lh3.googleusercontent.com/a/AEdFTp6S_bJy0uer4h3flo6Kh8U7zRvsUjUHsUW0j9g6tw=s288-p-rw-no">
+    <link rel="icon" type="image/png" href="https://i.ibb.co/WW9QtTXL/favicon-1.png">
     <title>Portfolio d'Arthur Buisine</title>
   </head>
   <body>
@@ -17,21 +17,25 @@
       <div class="navigation">
         <a class="active" href="">Accueil</a>
         <a href="projects">Projets</a>
+        <a href="experience">Expériences</a>
         <a class="split" href="https://github.com/Unstonnn" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i> GitHub</a>
-        <a class="split locale" href="../en"><i class="fa fa-globe" aria-hidden="true"></i> EN</a>
+        <a class="locale" href="../en"><i class="fa fa-globe" aria-hidden="true"></i> EN</a>
       </div>
     </header>
 
     <main>
       <section id="hero">
         <div class="hero-card">
-          <img src="https://lh3.googleusercontent.com/a/AEdFTp6S_bJy0uer4h3flo6Kh8U7zRvsUjUHsUW0j9g6tw=s288-p-rw-no" alt="Arthur Buisine">
+          <div class="hero-photo">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczPWn2f8Nbs4Y8TtVM0Ezki9nOwO2tkhSRuKSDIdPse1oWYL0VUybiTaivQ6G8yccsQteH4rg8H8kZmFLx4lPcyxrfyVrWUKK4on75GsRBPK3kcsQTdW=s800" alt="Arthur Buisine">
+          </div>
           <div class="hero-copy">
             <p class="eyebrow">Bonjour, je suis</p>
             <h1>Arthur Buisine</h1>
-            <p class="hero-description">Élève de première, j'apprends Python et d'autres langages de programmation.</p>
+            <p class="hero-description">Élève en terminale, j'apprends Python et d'autres langages de programmation.</p>
             <div class="hero-actions">
               <a class="button primary" href="projects">Voir les projets</a>
+              <a class="button primary" href="experience">Voir les expériences</a>
             </div>
           </div>
         </div>
@@ -46,7 +50,7 @@
         <div class="projects-grid">
           <article class="project-card">
             <h2>Parcours scolaire</h2>
-            <p>Je suis élève de première à l'International French School of Singapore, et je fais l'aller-retour entre cette école et l'École Jeannine Manuel Lille depuis le CM1.</p>
+            <p>Je suis élève en terminale à l'International French School of Singapore, et je fais l'aller-retour entre cette école et l'École Jeannine Manuel Lille depuis le CM1.</p>
           </article>
           <article class="project-card">
             <h2>Passion pour le code</h2>
@@ -66,24 +70,24 @@
 
         <div class="projects-grid">
           <article class="project-card">
-            <h2>Digital Disaster</h2>
-            <p>Un projet de groupe où nous avons créé un jeu 3D en Python, réalisé dans notre cours d'informatique.</p>
-            <p class="project-tags">Python · 3D Graphics</p>
-            <a class="project-link" href="https://gitlab.com/digitaldisaster/digitaldisaster" target="_blank" rel="noopener noreferrer">Voir sur GitLab</a>
+            <h2>Échecs</h2>
+            <p>Un jeu d'échecs orienté objet en Python avec Pygame, réalisé pour un projet scolaire en informatique. Jouable en local ou contre Stockfish.</p>
+            <p class="project-tags">Python · Pygame</p>
+            <a class="project-link" href="https://github.com/Unstonnn/chess" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
           </article>
 
           <article class="project-card">
-            <h2>La Nuit du Code 2023</h2>
-            <p>Une game jam de 6 heures pour créer un jeu vidéo en Scratch, réalisée avec un ami en 4ᵉ.</p>
-            <p class="project-tags">Scratch · Game Development</p>
-            <a class="project-link" href="https://scratch.mit.edu/projects/854104059/" target="_blank" rel="noopener noreferrer">Voir sur Scratch</a>
+            <h2>NASA Space Apps Challenge</h2>
+            <p>Avec mon coéquipier, j'ai participé au NASA Space Apps Challenge et créé Space Sweeper, un jeu de gestion de mission pour nettoyer les débris orbitaux.</p>
+            <p class="project-tags">C# · Unity</p>
+            <a class="project-link" href="https://github.com/French-Seniors/Space-Apps" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
           </article>
 
           <article class="project-card">
-            <h2>Portfolio</h2>
-            <p>Un site portfolio pour présenter moi, mes projets et mes compétences. C'est ceci que vous visitez là !</p>
-            <p class="project-tags">HTML · CSS · JavaScript</p>
-            <a class="project-link" href="https://github.com/Unstonnn/portfolio" target="_blank" rel="noopener noreferrer">Voir sur GitHub</a>
+            <h2>Formation en développement de jeux</h2>
+            <p>J'ai suivi une formation en développement de jeux chez Makefe.st, où j'ai appris à programmer en C# et à créer des jeux avec Unity.</p>
+            <p class="project-tags">C# · Unity</p>
+            <a class="project-link" href="https://makefe.st/en" target="_blank" rel="noopener noreferrer">Visiter Makefe.st</a>
           </article>
         </div>
 
