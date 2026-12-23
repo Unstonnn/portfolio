@@ -16,7 +16,63 @@
     <meta property="og:description" content="Découvrez les stages d'observation d'Arthur Buisine chez Advens, Renault et Ankama, et ses découvertes en cybersécurité, ingénierie et jeux vidéo.">
     <meta property="og:site_name" content="Arthur Buisine">
     <link rel="canonical" href="https://arthurbuisine.com/fr/experience/">
-    <link rel="stylesheet" href="../../style.css">
+    <style>
+      @font-face { font-family: 'Outfit'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../fonts/outfit-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Outfit'; font-style: normal; font-weight: 400; font-display: swap; src: url('../../fonts/outfit-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+      @font-face { font-family: 'Orbitron'; font-style: normal; font-weight: 700; font-display: swap; src: url('../../fonts/orbitron-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      :root { --bg-start: #00384e; --bg-end: #0077a7; --surface: rgba(15, 23, 42, .92); --text: #f5f7fb; --muted: #cdd6f4; --accent: #04a0df; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; overflow-x: hidden; font-family: 'Outfit', sans-serif; font-weight: 400; color: var(--text); background: linear-gradient(180deg, var(--bg-start), var(--bg-end)); line-height: 1.5; }
+      h1, h2 { font-family: 'Orbitron', sans-serif; font-weight: 700; }
+      img { max-width: 100%; height: auto; display: block; }
+      .icon { display: inline-block; width: 1em; height: 1em; object-fit: contain; vertical-align: -.125em; }
+      .navigation .icon { filter: brightness(0) invert(1); }
+      a { color: inherit; text-decoration: none; }
+      .navigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem; padding: .8rem 1rem; background: rgba(11, 19, 31, .92); border-radius: 1rem; margin: 1rem auto 0; width: min(1100px, calc(100% - 2rem)); }
+      .navigation a { padding: .9rem 1.2rem; color: var(--text); border-radius: .9rem; transition: background .25s ease, color .25s ease; font-size: clamp(.95rem, 1.4vw, 1.1rem); }
+      .navigation a:hover, .navigation a.active { background: rgba(2, 119, 165, .16); color: #fff; }
+      .navigation a.split { margin-left: auto; }
+      .navigation a.locale { border: 1px solid rgba(255, 255, 255, .18); }
+      main { width: min(1200px, calc(100% - 2rem)); margin: 2rem auto 3rem; }
+      #hero { background: var(--surface); border-radius: 2rem; padding: 2rem; box-shadow: 0 24px 60px rgba(0, 0, 0, .2); }
+      .hero-card { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 2rem; align-items: center; }
+      .hero-copy .eyebrow { text-transform: uppercase; letter-spacing: .25em; color: var(--accent); margin: 0 0 .8rem; font-size: .85rem; }
+      .hero-copy h1 { margin: 0; font-size: clamp(2.8rem, 4vw, 4.8rem); line-height: .95; }
+      .hero-description { max-width: 720px; margin: 1rem 0 1.5rem; color: var(--muted); font-size: clamp(1rem, 1.25vw, 1.2rem); }
+      .content-section { margin-top: 3rem; padding: 2rem; background: rgba(11, 19, 31, .95); border-radius: 2rem; border: 1px solid rgba(255, 255, 255, .08); }
+      .section-header { max-width: 760px; margin-bottom: 2rem; }
+      .section-header h1 { margin: 0; font-size: clamp(2.2rem, 3vw, 3rem); }
+      .section-header p { margin: .85rem 0 0; color: var(--muted); font-size: 1rem; }
+      .project-detail .project-card { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: stretch; }
+      .project-card { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); border-radius: 1.5rem; padding: 1.7rem; }
+      .project-content { display: flex; flex-direction: column; height: 100%; }
+      .project-content > p:first-child { flex: 1 0 auto; }
+      .project-card p, .project-tags { color: var(--muted); }
+      .project-card p { margin: 0 0 1.2rem; }
+      .project-tags { display: inline-block; margin-bottom: 1.3rem; font-size: .95rem; }
+      .project-image { width: 100%; border-radius: 1.25rem; object-fit: cover; height: 260px; }
+      .project-image-wrapper { width: 100%; margin: 0; min-width: 0; }
+      .ankama-image-frame { height: 260px; overflow: hidden; border-radius: 1.25rem; }
+      .ankama-image-frame .project-image { height: 100%; min-height: 0; transform: translate(10px, 28px) scale(1.15); }
+      .project-image-wrapper figcaption { margin-top: .6rem; color: var(--muted); font-size: .85rem; text-align: right; }
+      @media (max-width: 760px) {
+        .navigation { justify-content: center; gap: .5rem; padding: .75rem .9rem; }
+        .navigation a { padding: .85rem 1rem; }
+        .hero-card { grid-template-columns: 1fr; text-align: center; }
+        .project-detail .project-card { grid-template-columns: 1fr; }
+        .project-card, .content-section { padding: 1.5rem; }
+        .project-image { height: auto; min-height: 180px; }
+        .navigation a.split { margin-left: 0; }
+      }
+      @media (max-width: 560px) {
+        main { margin: 1rem auto 2rem; }
+        .navigation { width: calc(100% - 1rem); }
+        .navigation a { flex: 1 1 100%; min-width: 0; text-align: center; }
+        .hero-description, .section-header p, .project-card p, .project-tags { font-size: .98rem; }
+      }
+    </style>
+    <link rel="preload" href="../../style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="../../style.css"></noscript>
     <link rel="preload" href="../../fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../../fonts/orbitron-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
@@ -76,7 +132,7 @@
             <p class="project-tags">Stage d'observation · Ingénierie</p>
           </div>
           <figure class="project-image-wrapper">
-            <img class="project-image" src="/images/photos/GWMEV6SONFEU7JF4O6J7WIZE4Q.webp" alt="Centre d'essais technique Renault de Lardy" width="932" height="582">
+            <img class="project-image" src="/images/photos/GWMEV6SONFEU7JF4O6J7WIZE4Q.webp" alt="Centre d'essais technique Renault de Lardy" width="932" height="582" loading="lazy" decoding="async">
             <figcaption>Source de l'image : <a href="https://www.leparisien.fr/essonne-91/en-essonne-renault-fonce-vers-lelectrique-le-site-de-lardy-ne-sera-pas-delocalise-26-03-2024-DYHWFOCIDZCNLGJ6AVKEECT4ZU.php" target="_blank" rel="noopener noreferrer">Le Parisien</a></figcaption>
           </figure>
         </div>
@@ -94,7 +150,7 @@
           </div>
           <figure class="project-image-wrapper">
             <div class="ankama-image-frame">
-              <img class="project-image ankama-image" src="/images/photos/ankama.webp" alt="Les studios Ankama à Roubaix" width="1908" height="858">
+              <img class="project-image ankama-image" src="/images/photos/ankama.webp" alt="Les studios Ankama à Roubaix" width="1000" height="450" loading="lazy" decoding="async">
             </div>
           </figure>
         </div>
